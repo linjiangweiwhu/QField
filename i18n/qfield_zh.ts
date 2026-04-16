@@ -7,7 +7,7 @@
     </message>
     <message>
         <source>Support QField</source>
-        <translation>支持QField</translation>
+        <translation>支持GeoSeek</translation>
     </message>
     <message>
         <source>Changelog</source>
@@ -23,7 +23,7 @@
     </message>
     <message>
         <source>Powered by QField</source>
-        <translation>由QField提供支持</translation>
+        <translation>由GeoSeek提供支持</translation>
     </message>
     <message>
         <source>%1 app directories</source>
@@ -165,7 +165,7 @@
     </message>
     <message>
         <source>You may check the Portable Project section in the QField documentation for more help.</source>
-        <translation type="vanished">您可以查看QField文档中的“便携式工程”章节获取更多帮助。</translation>
+        <translation type="vanished">您可以查看GeoSeek文档中的“便携式工程”章节获取更多帮助。</translation>
     </message>
     <message>
         <source>You may check the %1Portable Project%2 documentation page for more help.</source>
@@ -464,7 +464,7 @@ Cancel to make a minimal device scan instead.</source>
     <name>Changelog</name>
     <message>
         <source>What&apos;s new in QField</source>
-        <translation>QField更新内容</translation>
+        <translation>GeoSeek更新内容</translation>
     </message>
     <message>
         <source>Error while fetching changelog, try again later.</source>
@@ -472,15 +472,15 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Support QField</source>
-        <translation>支持QField</translation>
+        <translation>支持GeoSeek</translation>
     </message>
     <message>
         <source>Check the latest QField changes on </source>
-        <translation>查看QField最新版更新内容</translation>
+        <translation>查看GeoSeek最新版更新内容</translation>
     </message>
     <message>
         <source>QField releases page</source>
-        <translation>QField发布页面</translation>
+        <translation>GeoSeek发布页面</translation>
     </message>
 </context>
 <context>
@@ -850,7 +850,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>QFieldCloud on-demand attachment error: </source>
-        <translation>QFieldCloud按需附件错误: </translation>
+        <translation>GeoSeekCloud按需附件错误: </translation>
     </message>
     <message>
         <source>Empty</source>
@@ -1338,11 +1338,11 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     <name>HelpLocatorFilter</name>
     <message>
         <source>QField Documentation</source>
-        <translation>QField文档</translation>
+        <translation>GeoSeek文档</translation>
     </message>
     <message>
         <source>Returns QField documentation pages matching terms.</source>
-        <translation>打开与项相匹配的QField文档页面。</translation>
+        <translation>打开与项相匹配的GeoSeek文档页面。</translation>
     </message>
 </context>
 <context>
@@ -1605,7 +1605,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     <name>LocalFilesModel</name>
     <message>
         <source>QField files directory</source>
-        <translation>QField文件目录</translation>
+        <translation>GeoSeek文件目录</translation>
     </message>
     <message>
         <source>Imported projects</source>
@@ -2538,7 +2538,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>Learn more about QFieldCloud here</source>
-        <translation>在此了解有关QFieldCloud的更多信息</translation>
+        <translation>在此了解有关GeoSeekCloud的更多信息</translation>
     </message>
     <message>
         <source>Create Project</source>
@@ -2550,7 +2550,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>QFieldCloud allows to synchronize and merge the data collected by your team in %1. From small individual projects to large data collection campaigns. </source>
-        <translation>QFieldCloud允许同步与合并您的团队在%1中收集的数据。从小型个人工程到大型数据收集活动。</translation>
+        <translation>GeoSeekCloud允许同步与合并您的团队在%1中收集的数据。从小型个人工程到大型数据收集活动。</translation>
     </message>
 </context>
 <context>
@@ -2807,7 +2807,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>Learn more about QFieldCloud</source>
-        <translation>了解有关QFieldCloud的更多信息</translation>
+        <translation>了解有关GeoSeekCloud的更多信息</translation>
     </message>
     <message>
         <source>QFieldCloud</source>
@@ -2826,19 +2826,19 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     <name>QFieldCloudPackageLayersFeedback</name>
     <message>
         <source>Problematic QFieldCloud layer packaging</source>
-        <translation type="vanished">QFieldCloud图层打包存在问题</translation>
+        <translation type="vanished">GeoSeekCloud图层打包存在问题</translation>
     </message>
     <message>
         <source>Some layers have not been packaged correctly on QFieldCloud. These layers might be misconfigured or their data source is not accessible from the QFieldCloud server.</source>
-        <translation type="vanished">QFieldCloud中的某些图层未正确打包。这些图层可能配置错误，或者无法从QFieldCloud服务器访问其数据源。</translation>
+        <translation type="vanished">GeoSeekCloud中的某些图层未正确打包。这些图层可能配置错误，或者无法从GeoSeekCloud服务器访问其数据源。</translation>
     </message>
     <message>
         <source>QFieldCloud had troubles packaging your project</source>
-        <translation>QFieldCloud在打包工程时遇到问题</translation>
+        <translation>GeoSeekCloud在打包工程时遇到问题</translation>
     </message>
     <message>
         <source>Some layers have not been packaged correctly on QFieldCloud. These layers might be misconfigured or their data source is not accessible from the QFieldCloud server. Please check the logs of the latest packaging job on the qfield.cloud website.</source>
-        <translation>QFieldCloud的某些图层未正确打包。这些图层可能配置错误，或者无法从QFieldCloud服务器访问其的数据源。请在 qfield.cloud 网站查看最新打包作业日志。</translation>
+        <translation>GeoSeekCloud的某些图层未正确打包。这些图层可能配置错误，或者无法从GeoSeekCloud服务器访问其的数据源。请在 qfield.cloud 网站查看最新打包作业日志。</translation>
     </message>
 </context>
 <context>
@@ -2849,15 +2849,15 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>The current project is not stored on QFieldCloud.&lt;br&gt;&lt;br&gt;</source>
-        <translation type="vanished">当前工程未存储在QFieldCloud。&lt;br&gt;&lt;br&gt;</translation>
+        <translation type="vanished">当前工程未存储在GeoSeekCloud。&lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
         <source>Storing projects on QFieldCloud offers seamless synchornization, offline editing, and team management.&lt;br&gt;&lt;br&gt;</source>
-        <translation type="vanished">将工程存储在QFieldCloud可提供无缝同步、离线编辑和团队管理。&lt;br&gt;&lt;br&gt;</translation>
+        <translation type="vanished">将工程存储在GeoSeekCloud可提供无缝同步、离线编辑和团队管理。&lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
         <source>Learn more about QFieldCloud</source>
-        <translation>了解有关QFieldCloud的更多信息</translation>
+        <translation>了解有关GeoSeekCloud的更多信息</translation>
     </message>
     <message>
         <source>Disconnected from the cloud.</source>
@@ -2873,7 +2873,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>This QFieldCloud project was first downloaded with another cloud account. Please sign in with the original account for this project to use the QFieldCloud functionality.</source>
-        <translation>该QFieldCloud工程最初是通过另一个云帐户下载的，请使用此工程的原始帐户登录以使用QFieldCloud功能。</translation>
+        <translation>该GeoSeekCloud工程最初是通过另一个云帐户下载的，请使用此工程的原始帐户登录以使用GeoSeekCloud功能。</translation>
     </message>
     <message>
         <source>Downloading %1%…</source>
@@ -2881,7 +2881,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>QFieldCloud is preparing the latest data just for you. This might take some time, please hold tight…</source>
-        <translation type="vanished">QFieldCloud正在为您准备最新数据。这可能需要一些时间，请稍等...</translation>
+        <translation type="vanished">GeoSeekCloud正在为您准备最新数据。这可能需要一些时间，请稍等...</translation>
     </message>
     <message>
         <source>Uploading %1%…</source>
@@ -2889,7 +2889,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>QFieldCloud is applying the latest uploaded changes. This might take some time, please hold tight…</source>
-        <translation type="vanished">QFieldCloud正在请求最新上传的修改。这可能需要一些时间，请稍等...</translation>
+        <translation type="vanished">GeoSeekCloud正在请求最新上传的修改。这可能需要一些时间，请稍等...</translation>
     </message>
     <message>
         <source>A server error has occured, please try again.</source>
@@ -2917,7 +2917,7 @@ The features geometries will be combined into feature &apos;%1&apos;, which will
     </message>
     <message>
         <source>Synchronize the whole project with all modified features and download the freshly updated project with all the applied changes from QFieldCloud.</source>
-        <translation>将整个工程与所有已修改的要素进行同步，并从QFieldCloud下载最新更新的工程和所有已使用的修改。</translation>
+        <translation>将整个工程与所有已修改的要素进行同步，并从GeoSeekCloud下载最新更新的工程和所有已使用的修改。</translation>
     </message>
     <message>
         <source>Push changes</source>
@@ -3029,7 +3029,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud is packaging the latest data just for you; this might take some time, please hold tight</source>
-        <translation>QFieldCloud正在为您打包最新数据；这可能需要一些时间，请稍等</translation>
+        <translation>GeoSeekCloud正在为您打包最新数据；这可能需要一些时间，请稍等</translation>
     </message>
     <message>
         <source>Downloading, %1% of %2 fetched</source>
@@ -3041,7 +3041,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>Reaching out to QFieldCloud to download project</source>
-        <translation>联系QFieldCloud下载工程</translation>
+        <translation>联系GeoSeekCloud下载工程</translation>
     </message>
     <message numerus="yes">
         <source>Automatically push changes every %n minute(s)</source>
@@ -3053,7 +3053,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>Storing projects on QFieldCloud offers seamless synchronization, offline editing, and team management.&lt;br&gt;&lt;br&gt;</source>
-        <translation>将工程文件存储在QFieldCloud中，可提供无缝同步、离线编辑和团队管理等功能。&lt;br&gt;&lt;br&gt;</translation>
+        <translation>将工程文件存储在GeoSeekCloud中，可提供无缝同步、离线编辑和团队管理等功能。&lt;br&gt;&lt;br&gt;</translation>
     </message>
     <message>
         <source>Pushing changes, %1%…</source>
@@ -3061,15 +3061,15 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud is applying the latest pushed changes. This might take some time, please hold tight…</source>
-        <translation>QFieldCloud正在请求最新的推送更改。这可能需要一些时间，请稍等…</translation>
+        <translation>GeoSeekCloud正在请求最新的推送更改。这可能需要一些时间，请稍等…</translation>
     </message>
     <message>
         <source>Uploading the current project to QFieldCloud.</source>
-        <translation>正在将当前工程上传到QFieldCloud。</translation>
+        <translation>正在将当前工程上传到GeoSeekCloud。</translation>
     </message>
     <message>
         <source>The current project is not stored on QFieldCloud.</source>
-        <translation>当前工程未存储在QFieldCloud。</translation>
+        <translation>当前工程未存储在GeoSeekCloud。</translation>
     </message>
     <message>
         <source>Cloudifying project</source>
@@ -3150,7 +3150,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source> (see more in the QField error log)…</source>
-        <translation> (请查阅QField错误日志中的更多信息)…</translation>
+        <translation> (请查阅GeoSeek错误日志中的更多信息)…</translation>
     </message>
     <message>
         <source>Job creation finished, but the server response is missing required fields: id(string)</source>
@@ -3245,7 +3245,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud is packaging project, hold tight</source>
-        <translation>QFieldCloud正在打包工程</translation>
+        <translation>GeoSeekCloud正在打包工程</translation>
     </message>
     <message>
         <source>Downloading project</source>
@@ -3396,7 +3396,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source> (see more in the QField error log)…</source>
-        <translation type="vanished"> (请查阅QField错误日志中的更多信息)…</translation>
+        <translation type="vanished"> (请查阅GeoSeek错误日志中的更多信息)…</translation>
     </message>
     <message>
         <source>Failed to copy some of the downloaded files on your device. Check your device storage.</source>
@@ -3451,7 +3451,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud is preparing the latest data just for you. This might take some time, please hold tight…</source>
-        <translation type="vanished">QFieldCloud正在为您准备最新数据。这可能需要一些时间，请稍等...</translation>
+        <translation type="vanished">GeoSeekCloud正在为您准备最新数据。这可能需要一些时间，请稍等...</translation>
     </message>
     <message>
         <source>Uploading…</source>
@@ -3527,7 +3527,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud is packaging the latest data just for you; this might take some time, please hold tight</source>
-        <translation>QFieldCloud正在为您打包最新数据；这可能需要一些时间，请稍等</translation>
+        <translation>GeoSeekCloud正在为您打包最新数据；这可能需要一些时间，请稍等</translation>
     </message>
     <message>
         <source>Downloading, %1% of %2 fetched</source>
@@ -3539,7 +3539,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>Reaching out to QFieldCloud to download project</source>
-        <translation>联系QFieldCloud下载工程</translation>
+        <translation>联系GeoSeekCloud下载工程</translation>
     </message>
     <message>
         <source>No cloud projects found. To get started, %1read the documentation%2.</source>
@@ -3575,7 +3575,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud project details fetching failed</source>
-        <translation>QFieldCloud工程详细信息获取失败</translation>
+        <translation>GeoSeekCloud工程详细信息获取失败</translation>
     </message>
     <message>
         <source>View Project Folder</source>
@@ -3609,7 +3609,7 @@ While you can still view and use the project, it is strongly recommended to rese
     <name>QFieldCloudStatus</name>
     <message>
         <source>QFieldCloud server is not reachable</source>
-        <translation>QFieldCloud服务器无法访问</translation>
+        <translation>GeoSeekCloud服务器无法访问</translation>
     </message>
     <message>
         <source>The server at %1 could not be reached. Please check your internet connection.</source>
@@ -3617,11 +3617,11 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>QFieldCloud is under maintenance</source>
-        <translation>QFieldCloud正在维护中</translation>
+        <translation>GeoSeekCloud正在维护中</translation>
     </message>
     <message>
         <source>QFieldCloud service is degraded</source>
-        <translation>QFieldCloud服务已降级</translation>
+        <translation>GeoSeekCloud服务已降级</translation>
     </message>
     <message>
         <source>There is an ongoing incident</source>
@@ -3754,7 +3754,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>Push to QFieldCloud</source>
-        <translation>推送到QFieldCloud</translation>
+        <translation>推送到GeoSeekCloud</translation>
     </message>
     <message>
         <source>Add to favorites</source>
@@ -3814,11 +3814,11 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>Push file(s) to QFieldCloud</source>
-        <translation>将文件推送到QFieldCloud</translation>
+        <translation>将文件推送到GeoSeekCloud</translation>
     </message>
     <message>
         <source>Please select one or more files to push to QFieldCloud.</source>
-        <translation>请选择一个或多个文件推送到QFieldCloud。</translation>
+        <translation>请选择一个或多个文件推送到GeoSeekCloud。</translation>
     </message>
     <message>
         <source>Delete file(s)</source>
@@ -3826,11 +3826,11 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>‘%1’ is being uploaded to QFieldCloud</source>
-        <translation>‘%1’ 正在上传到QFieldCloud</translation>
+        <translation>‘%1’ 正在上传到GeoSeekCloud</translation>
     </message>
     <message>
         <source>Items being uploaded to QFieldCloud</source>
-        <translation>正在上传到QFieldCloud的项目</translation>
+        <translation>正在上传到GeoSeekCloud的项目</translation>
     </message>
     <message>
         <source>Remove File(s)</source>
@@ -3996,7 +3996,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>If disabled, QField will use a minimalist internal camera instead of the camera app on the device.&lt;br&gt;Tip: Enable this option and install the open camera app to create geo tagged photos.</source>
-        <translation type="vanished">如禁用，QField将使用简易的内部相机替代设备上的相机应用程序。&lt;br&gt;提示：开启此选项并安装相机应用程序可以创建带有地理位置标签的照片。</translation>
+        <translation type="vanished">如禁用，GeoSeek将使用简易的内部相机替代设备上的相机应用程序。&lt;br&gt;提示：开启此选项并安装相机应用程序可以创建带有地理位置标签的照片。</translation>
     </message>
     <message>
         <source>Fast editing mode</source>
@@ -4028,7 +4028,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>If enabled, anonymized metrics will be collected and sent to help improve QField for everyone.</source>
-        <translation type="vanished">如果启用，将收集并发送匿名测评数据，以帮助改善QField的个人使用体验。</translation>
+        <translation type="vanished">如果启用，将收集并发送匿名测评数据，以帮助改善GeoSeek的个人使用体验。</translation>
     </message>
     <message>
         <source>General</source>
@@ -4052,7 +4052,7 @@ While you can still view and use the project, it is strongly recommended to rese
     </message>
     <message>
         <source>To apply the selected user interface language, QField needs to completely shutdown and restart.</source>
-        <translation type="vanished">要应用选中的用户界面语言，QField需要完全关闭并重新启动。</translation>
+        <translation type="vanished">要应用选中的用户界面语言，GeoSeek需要完全关闭并重新启动。</translation>
     </message>
     <message>
         <source>system</source>
@@ -4190,7 +4190,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>QField Settings</source>
-        <translation type="vanished">QField设置</translation>
+        <translation type="vanished">GeoSeek设置</translation>
     </message>
     <message>
         <source>Time of inactivity in seconds before the screen brightness get be dimmed to preserve battery.</source>
@@ -4506,7 +4506,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Configure a network proxy to route QField&apos;s traffic through a proxy server. Useful for corporate networks and VPNs.</source>
-        <translation>配置网络代理，通过代理服务器路径QField的流量。适用于企业网络和VPN。</translation>
+        <translation>配置网络代理，通过代理服务器路径GeoSeek的流量。适用于企业网络和VPN。</translation>
     </message>
     <message>
         <source>If enabled, the native camera provided by the operating system will be used.</source>
@@ -4536,7 +4536,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>QFieldCloud Unknown Error</source>
-        <translation>QFieldCloud未知错误</translation>
+        <translation>GeoSeekCloud未知错误</translation>
     </message>
     <message>
         <source>Status not ok</source>
@@ -4604,7 +4604,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Please wait while QField installation finalizes.</source>
-        <translation>QField正在完成安装，请稍候。</translation>
+        <translation>GeoSeek正在完成安装，请稍候。</translation>
     </message>
     <message>
         <source>averaged</source>
@@ -4904,7 +4904,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Map printed on %1 using QField</source>
-        <translation>使用QField在%1打印地图</translation>
+        <translation>使用GeoSeek在%1打印地图</translation>
     </message>
     <message>
         <source>Could not load resource font: %1</source>
@@ -5207,7 +5207,7 @@ Cancel to make a minimal device scan instead.</source>
     <name>SystemLoader</name>
     <message>
         <source>Preparing QField, this is a one time operation that might take some time</source>
-        <translation type="vanished">正在准备QField，请稍等</translation>
+        <translation type="vanished">正在准备GeoSeek，请稍等</translation>
     </message>
 </context>
 <context>
@@ -5791,7 +5791,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Hey there, how do you like your experience with QField so far?</source>
-        <translation type="vanished">嘿，到目前为止，您如何看待QField？</translation>
+        <translation type="vanished">嘿，到目前为止，您如何看待GeoSeek？</translation>
     </message>
     <message>
         <source>That&apos;s great! We&apos;d love for you to click on the button below and leave a comment on the store.</source>
@@ -5807,7 +5807,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>To improve stability for everyone, QField collects and sends anonymized metrics.</source>
-        <translation type="vanished">为了提高稳定性，QField将收集并发送匿名测评数据。</translation>
+        <translation type="vanished">为了提高稳定性，GeoSeek将收集并发送匿名测评数据。</translation>
     </message>
     <message>
         <source>I agree</source>
@@ -5819,7 +5819,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>QFieldCloud projects</source>
-        <translation type="vanished">QFieldCloud工程</translation>
+        <translation type="vanished">GeoSeekCloud工程</translation>
     </message>
     <message>
         <source>Open local file</source>
@@ -5847,11 +5847,11 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Welcome to QField. First time using this application? Try out sample projects listed in the list below.</source>
-        <translation type="vanished">欢迎使用QField！是第一次使用本应用吗？试试下方文件列表的一些示例工程吧。</translation>
+        <translation type="vanished">欢迎使用GeoSeek！是第一次使用本应用吗？试试下方文件列表的一些示例工程吧。</translation>
     </message>
     <message>
         <source>Welcome back to QField.</source>
-        <translation type="vanished">欢迎使用QField</translation>
+        <translation type="vanished">欢迎使用GeoSeek</translation>
     </message>
     <message>
         <source>Default project</source>
@@ -6052,7 +6052,7 @@ project</source>
     <name>gallery_relation_editor</name>
     <message>
         <source>QFieldCloud on-demand attachment error: </source>
-        <translation>QFieldCloud按需附件错误: </translation>
+        <translation>GeoSeekCloud按需附件错误: </translation>
     </message>
     <message>
         <source>The external storage&apos;s authentication configuration ID is missing, please insure it is imported into %1</source>
@@ -6281,7 +6281,7 @@ project</source>
     </message>
     <message>
         <source>About QField</source>
-        <translation type="vanished">关于QField</translation>
+        <translation type="vanished">关于GeoSeek</translation>
     </message>
     <message>
         <source>Select template below</source>
@@ -6293,7 +6293,7 @@ project</source>
     </message>
     <message>
         <source>QField has no permissions to use positioning.</source>
-        <translation type="vanished">QField没有使用定位的权限。</translation>
+        <translation type="vanished">GeoSeek没有使用定位的权限。</translation>
     </message>
     <message>
         <source>Map Canvas Options</source>
@@ -6489,11 +6489,11 @@ project</source>
     </message>
     <message>
         <source>Changes failed to reach QFieldCloud: %1</source>
-        <translation>修改无法上传至QFieldCloud: %1</translation>
+        <translation>修改无法上传至GeoSeekCloud: %1</translation>
     </message>
     <message>
         <source>Changes successfully pushed to QFieldCloud</source>
-        <translation>修改已成功上传至QFieldCloud</translation>
+        <translation>修改已成功上传至GeoSeekCloud</translation>
     </message>
     <message>
         <source>Press back again to close project and app</source>
@@ -6785,7 +6785,7 @@ project</source>
     </message>
     <message>
         <source>Push changes, synchronize or revert changes to and from QFieldCloud when a cloud project is opened.</source>
-        <translation>打开云工程时，向QFieldCloud推送、同步或从QFieldCloud还原更改。</translation>
+        <translation>打开云工程时，向GeoSeekCloud推送、同步或从GeoSeekCloud还原更改。</translation>
     </message>
     <message>
         <source>Project folder</source>
