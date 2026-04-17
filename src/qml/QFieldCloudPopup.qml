@@ -29,7 +29,7 @@ Popup {
     anchors.fill: parent
 
     header: QfPageHeader {
-      title: qsTr('QFieldCloud')
+      title: qsTr('GeoSeekCloud')
 
       showBackButton: true
       showCancelButton: false

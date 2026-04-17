@@ -32,14 +32,6 @@ jobs:
             qt_arch: 'android_arm64_v8a'
             all_files_access: 'ON'
             artifact_name: 'android-arm64'
-          - triplet: 'arm-neon-android'
-            qt_arch: 'android_armv7'
-            all_files_access: 'OFF'
-            artifact_name: 'android-arm-neon'
-          - triplet: 'arm-neon-android'
-            qt_arch: 'android_armv7'
-            all_files_access: 'ON'
-            artifact_name: 'android-arm-neon'
 
     steps:
       - name: 🐣 Checkout
@@ -235,7 +227,6 @@ jobs:
         if: ${{ env.SENTRY_AUTH_TOKEN != '' }}
         run: |
           wget https://sos-ch-dk-2.exo.io/qfieldapks/ci-builds/qfield-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm64.apk
-          wget https://sos-ch-dk-2.exo.io/qfieldapks/ci-builds/qfield-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm-neon.apk
 
       - name: Upload to Google Play Store
         if: ${{ env.SENTRY_AUTH_TOKEN != '' }}
@@ -250,8 +241,7 @@ jobs:
           fi
 
           ./scripts/basic_upload_apks_service_account.py ch.opengis.${{ env.APP_PACKAGE_NAME }} beta "${RELEASE_MESSAGE}" \
-              qfield-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm64.apk \
-              qfield-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm-neon.apk
+              qfield-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm64.apk
         env:
           GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
 
@@ -281,9 +271,7 @@ jobs:
             <details>
             <summary>Other Android architectures</summary>
 
-            - [arm-neon](https://nightly.link/opengisch/QField/actions/runs/${{ github.run_id }}/qfield${{ env.APP_PACKAGE_NAME_SUFFIX }}-arm-neon-android.zip)
             - [**all access arm64**](https://nightly.link/opengisch/QField/actions/runs/${{ github.run_id }}/qfield_all_access${{ env.APP_PACKAGE_NAME_SUFFIX }}-arm64-android.zip)
-            - [all access arm-neon](https://nightly.link/opengisch/QField/actions/runs/${{ github.run_id }}/qfield_all_access${{ env.APP_PACKAGE_NAME_SUFFIX }}-arm-neon-android.zip)
             </details>
           pr: ${{ github.event.number }}
 
@@ -314,7 +302,5 @@ jobs:
             <details>
             <summary>Other Android architectures</summary>
 
-            - [arm-neon-android](https://qfieldapks.sos-ch-dk-2.exoscale-cdn.com/ci-builds/qfield-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm-neon.apk)
             - [**all access arm64-android**](https://qfieldapks.sos-ch-dk-2.exoscale-cdn.com/ci-builds/qfield_all_access-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm64.apk)
-            - [all access arm-neon-android](https://qfieldapks.sos-ch-dk-2.exoscale-cdn.com/ci-builds/qfield_all_access-${{ env.CI_PACKAGE_FILE_SUFFIX }}-android-arm-neon.apk)
             </details>

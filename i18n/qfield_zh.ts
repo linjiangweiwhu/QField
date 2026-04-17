@@ -5851,7 +5851,7 @@ Cancel to make a minimal device scan instead.</source>
     </message>
     <message>
         <source>Welcome back to QField.</source>
-        <translation type="vanished">欢迎使用GeoSeek</translation>
+        <translation type="vanished">欢迎使用GeoSeek modify by ljw</translation>
     </message>
     <message>
         <source>Default project</source>

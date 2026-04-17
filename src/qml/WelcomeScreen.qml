@@ -509,7 +509,7 @@ Page {
             }
 
             Repeater {
-              model: [qsTr("QFieldCloud\nprojects"), qsTr("Local projects and\n datasets"), qsTr("Create new\nproject")]
+              model: [qsTr("GeoSeekCloud\nprojects"), qsTr("Local projects and\n datasets"), qsTr("Create new\nproject")]
 
               delegate: Text {
                 Layout.preferredWidth: welcomeActions.width / 3

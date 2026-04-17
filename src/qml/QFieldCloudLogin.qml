@@ -52,7 +52,7 @@ Item {
       font.bold: true
       color: Theme.cloudColor
       wrapMode: Text.WordWrap
-      text: qsTr("QFieldCloud")
+      text: qsTr("GeoSeekCloud")
     }
 
     Text {

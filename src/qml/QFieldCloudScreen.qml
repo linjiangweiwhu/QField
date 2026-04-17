@@ -21,7 +21,7 @@ Page {
   rightPadding: mainWindow.sceneRightMargin
 
   header: QfPageHeader {
-    title: qsTr("QFieldCloud Projects")
+    title: qsTr("GeoSeekCloud Projects")
 
     showBackButton: true
     showApplyButton: false
